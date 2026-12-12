@@ -1,0 +1,6 @@
+# Local development captures and internal editorial/QA material
+/screenshots/
+/*_REPORT.md
+/README.md
+/generate-seo.ps1
+/seo-config.example.json
